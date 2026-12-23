@@ -1,5 +1,6 @@
 import datetime
 import hashlib
+import io
 import json
 import os
 import re
@@ -12,11 +13,29 @@ import xml.sax.saxutils
 PY3 = sys.version_info >= (3,)
 
 if PY3:
-	from urllib.parse import urlparse
+	from urllib.parse import urlsplit
+	text_type = str
 else:
-	import urlparse
+	from urlparse import urlsplit
+	text_type = unicode
 
-import tagger_swig
+if __package__ or "." in __name__:
+	from . import tagger_swig
+else:
+	import tagger_swig
+
+
+def to_str(value):
+	"""Return UTF-8 bytes as str in Python 3. In Python 2 they are str already."""
+	if PY3 and isinstance(value, bytes):
+		return value.decode("utf8", "replace")
+	return value
+
+
+def open_utf8(file, mode="r"):
+	if PY3:
+		return io.open(file, mode, encoding="utf8", newline="\n")
+	return open(file, mode)
 
 
 def entity_dict(qtype, qid):
@@ -61,7 +80,7 @@ class Tagger:
 		self.changelog_lock.acquire()
 		self.changelog_file = None
 		if os.path.exists(file):
-			for line in open(file):
+			for line in open_utf8(file):
 				tokens = line[:-1].split('\t')
 				if tokens[1] == "AddName":
 					self.add_name(tokens[2], tokens[3], tokens[4])
@@ -75,9 +94,9 @@ class Tagger:
 	def save_changelog(self, *args):
 		if self.changelog_file:
 			self.changelog_lock.acquire()
-			handle = open(self.changelog_file, "a")
+			handle = open_utf8(self.changelog_file, "a")
 			handle.write(datetime.datetime.now().strftime("%d%m%Y %H:%M:%S.%f\t"))
-			handle.write('\t'.join(map(str, args)))
+			handle.write('\t'.join([str(to_str(arg)) for arg in args]))
 			handle.write('\n')
 			handle.close()
 			self.changelog_lock.release()
@@ -86,7 +105,7 @@ class Tagger:
 		if file.startswith("http://"):
 			self.script = "<script src=\"%s\" type=\"text/javascript\"></script>\n" % file
 		else:
-			self.script = open(file).read()
+			self.script = open_utf8(file).read()
 
 	def load_global(self, file):
 		if not os.path.exists(file):
@@ -117,13 +136,15 @@ class Tagger:
 				if not match_base_ref:
 					insert = match_head_begin.end(0)
 					pre = document[:insert]
-					info = urlparse.urlsplit(uri)
+					info = urlsplit(uri)
 					href = info.scheme + "://" + info.netloc
 					if href[-1] != "\t":
 						href += "/"
 					base = "<base href=\"%s\" />" % href
+					if not PY3:
+						base = base.encode("utf8")
 					post = document[insert:]
-					document = "".join((pre, base.encode("utf8"), post))
+					document = "".join((pre, base, post))
 		match_head_end = self.re_head_end.search(document)
 		if match_head_end:
 			insert = match_head_end.start(0)
@@ -168,11 +189,12 @@ class Tagger:
 		return self.cpp_tagger.is_blocked(document_id, name)
 
 	def get_matches(self, document, document_id, entity_types, auto_detect=True, allow_overlap=False, protect_tags=True, max_tokens=5, tokenize_characters=False, ignore_blacklist=False, utf8_coordinates=False):
-		if not PY3:
-			if isinstance(document, unicode):
-				document = document.encode("utf8")
-				utf8_coordinates = True
-		document_id = str(document_id)
+		# The C++ code works on UTF-8 bytes and returns byte positions. For text
+		# they are mapped back to character positions; for bytes they are not.
+		if isinstance(document, text_type):
+			document = document.encode("utf8")
+			utf8_coordinates = True
+		document_id = str(to_str(document_id))
 		entity_types = set(entity_types)
 		self.document_types_lock.acquire()
 		if document_id in self.document_types:
@@ -217,7 +239,7 @@ class Tagger:
 			uniq = {}
 			for match in matches:
 				if match[2] is not None:
-					text = document[match[0]:match[1]+1]
+					text = to_str(document[match[0]:match[1]+1])
 					if text not in uniq:
 						uniq[text] = []
 					uniq[text].append(match)
@@ -244,7 +266,7 @@ class Tagger:
 		else:
 			uniq = {}
 			for match in matches:
-				text = document[match[0]:match[1]+1]
+				text = to_str(document[match[0]:match[1]+1])
 				if match[2] is not None:
 					for entity_type, entity_identifier in match[2]:
 						key = (text, entity_type, str(entity_identifier))
@@ -267,7 +289,7 @@ class Tagger:
 		return doc
 
 	def create_html(self, document, document_id, matches, basename="tagger", add_events=False, extra_classes=False, force_important=False, html_footer=""):
-		matches.sort()
+		matches.sort(key=lambda match: (match[0], match[1], match[2] or ()))
 		doc = []
 		i = 0
 		all_types = set()
@@ -278,9 +300,9 @@ class Tagger:
 		for match in matches:
 			length = match[0]-i
 			if length > 0:
-				doc.append(document[i:match[0]])
+				doc.append(to_str(document[i:match[0]]))
 			if match[2] is not None:
-				text = document[match[0]:match[1]+1]
+				text = to_str(document[match[0]:match[1]+1])
 				str = []
 				match_classes = [basename+"_match"]
 				match_types = set()
@@ -291,7 +313,7 @@ class Tagger:
 					if extra_classes:
 						match_classes.append(entity_identifier)
 				match_style = ''
-				for priority in sorted(self.styles.iterkeys()):
+				for priority in sorted(self.styles):
 					if priority not in self.types:
 						match_style = self.styles[priority]
 						break
@@ -305,7 +327,7 @@ class Tagger:
 					match_style = " !important;".join(match_style.split(";"))
 				md5 = hashlib.md5()
 				str = ";".join(str)
-				md5.update(str)
+				md5.update(str.encode("utf8") if PY3 else str)
 				key = md5.hexdigest()
 				divs[key] = str
 				doc.append('<span class="%s" style="%s" ' % (' '.join(match_classes), match_style))
@@ -319,7 +341,7 @@ class Tagger:
 			i = match[1] + 1
 		if i < len(document):
 			length = len(document)-i
-			doc.append(document[i:i+length+1])
+			doc.append(to_str(document[i:i+length+1]))
 		doc.append('<div class="%s_entities" style="display: none;">\n' % basename)
 		for key in divs:
 			str = divs[key]
@@ -329,25 +351,28 @@ class Tagger:
 		for entity_type in all_types:
 			doc.append('  <span>%i</span>\n' % entity_type)
 		doc.append('</div>\n')
-		doc.append('<div style="display: none;" id="%s_div_doi">%s</div>\n' % (basename, document_id))
+		doc.append('<div style="display: none;" id="%s_div_doi">%s</div>\n' % (basename, to_str(document_id)))
 		doc.append('<div name="reflect_v2" style="display: none;"></div>\n')
 		doc.append(html_footer)
 		doc.append('</body>\n</html>\n')
-		return self.postprocess_document(document_id, ''.join(doc))
+		return self.postprocess_document(to_str(document_id), ''.join(doc))
 
 	def get_html(self, document, document_id, entity_types, auto_detect=True, allow_overlap=False, protect_tags=True, max_tokens=5, tokenize_characters=False, ignore_blacklist=False, basename='tagger', add_events=False, extra_classes=False, force_important=False, html_footer=''):
 		matches = self.get_matches(document, document_id, entity_types, auto_detect, allow_overlap, protect_tags, max_tokens, tokenize_characters, ignore_blacklist)
 		return self.create_html(document, document_id, matches, basename=basename, add_events=add_events, extra_classes=extra_classes, force_important=force_important, html_footer=html_footer)
 
 	def get_jsonld(self, document, document_charset, document_id, annotation_index, entity_types, auto_detect=True, allow_overlap=False, protect_tags=True, max_tokens=5, tokenize_characters=False, ignore_blacklist=False):
+		# The offsets below translate byte positions, so get those for text too.
+		if isinstance(document, text_type):
+			document = document.encode("utf8")
+			document_charset = "utf8"
 		matches = self.get_matches(document, document_id, entity_types, auto_detect, allow_overlap, protect_tags, max_tokens, tokenize_characters, ignore_blacklist)
 		base = "_:"
 		if document_id is not None:
-			base = document_id
+			base = to_str(document_id)
 		offsets = {}
 		byte_offset = 0
-		if not PY3:
-			document = document.decode(document_charset)
+		document = document.decode(document_charset)
 		for char_offset, char in enumerate(document):
 					offsets[byte_offset] = char_offset
 					byte_offset += len(char.encode(document_charset))

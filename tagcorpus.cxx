@@ -6,6 +6,7 @@
 #include "segment_handlers.h"
 #include "threaded_batch_tagger.h"
 
+#include <boost/regex.hpp>
 #include <fstream>
 #include <iostream>
 

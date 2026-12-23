@@ -1,0 +1,1360 @@
+{
+ "blocked 0": [
+  true,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "blocked 1": [
+  true,
+  true,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "blocked 2": [
+  true,
+  true,
+  true,
+  false,
+  false,
+  false,
+  false
+ ],
+ "blocked 3": [
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  false
+ ],
+ "blocked 4": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "blocked after": [
+  true,
+  true,
+  false,
+  true,
+  true,
+  true,
+  true
+ ],
+ "blocked before": [
+  false,
+  false,
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "changelog": [
+  "AddName\tCK2\u03b1\t9606\tENSP00000217244\n",
+  "AddName\tGSK3\u03b2\t9606\tENSP00000324806\n",
+  "AddName\tM\u00e9ni\u00e9re disease\t-26\tDOID:9849\n",
+  "BlockName\tCK2\u03b1\t0\n",
+  "BlockName\tCK2\u03b1\t1\n",
+  "BlockName\tCK2\u03b1\t2\n",
+  "BlockName\tCK2\u03b1\t3\n",
+  "BlockName\tCK2\u03b1\t4\n",
+  "AllowName\tCK2\u03b1\t2\n",
+  "AllowName\tCK2\u03b1\t3\n"
+ ],
+ "check 'DOID:9849'": [
+  true,
+  false
+ ],
+ "check 'ENSP00000217244'": [
+  true,
+  false
+ ],
+ "check 'ENSP00000324806'": [
+  true,
+  false
+ ],
+ "entities_csv accents bytes": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093\nM\u00e9ni\u00e9re disease,-26,DOID:9849",
+ "entities_csv accents text": "CDK1,9606,ENSP00000378699\nM\u00e9ni\u00e9re disease,-26,DOID:9849\nPLK1,9606,ENSP00000300093",
+ "entities_csv ascii bytes": "CDK1,9606,ENSP00000378699\nHDAC6,9606,ENSP00000334061\nPLK1,9606,ENSP00000300093",
+ "entities_csv ascii text": "CDK1,9606,ENSP00000378699\nHDAC6,9606,ENSP00000334061\nPLK1,9606,ENSP00000300093",
+ "entities_csv empty bytes": "",
+ "entities_csv empty text": "",
+ "entities_csv ends_in_greek bytes": "GSK3\u03b2,9606,ENSP00000324806\nCK2\u03b1,9606,ENSP00000217244",
+ "entities_csv ends_in_greek text": "CK2\u03b1,9606,ENSP00000217244\nGSK3\u03b2,9606,ENSP00000324806",
+ "entities_csv four_byte bytes": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_csv four_byte text": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_csv greek bytes": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_csv greek text": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_csv html bytes": "CDK1,9606,ENSP00000378699\nHDAC6,9606,ENSP00000334061\nPLK1,9606,ENSP00000300093",
+ "entities_csv html text": "CDK1,9606,ENSP00000378699\nHDAC6,9606,ENSP00000334061\nPLK1,9606,ENSP00000300093",
+ "entities_csv no_match bytes": "",
+ "entities_csv no_match text": "",
+ "entities_csv reflect bytes": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_csv reflect text": "CDK1,9606,ENSP00000378699\nPLK1,9606,ENSP00000300093",
+ "entities_ssv accents bytes": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093\nM\u00e9ni\u00e9re disease;-26;DOID:9849",
+ "entities_ssv accents text": "CDK1;9606;ENSP00000378699\nM\u00e9ni\u00e9re disease;-26;DOID:9849\nPLK1;9606;ENSP00000300093",
+ "entities_ssv ascii bytes": "CDK1;9606;ENSP00000378699\nHDAC6;9606;ENSP00000334061\nPLK1;9606;ENSP00000300093",
+ "entities_ssv ascii text": "CDK1;9606;ENSP00000378699\nHDAC6;9606;ENSP00000334061\nPLK1;9606;ENSP00000300093",
+ "entities_ssv empty bytes": "",
+ "entities_ssv empty text": "",
+ "entities_ssv ends_in_greek bytes": "GSK3\u03b2;9606;ENSP00000324806\nCK2\u03b1;9606;ENSP00000217244",
+ "entities_ssv ends_in_greek text": "CK2\u03b1;9606;ENSP00000217244\nGSK3\u03b2;9606;ENSP00000324806",
+ "entities_ssv four_byte bytes": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_ssv four_byte text": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_ssv greek bytes": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_ssv greek text": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_ssv html bytes": "CDK1;9606;ENSP00000378699\nHDAC6;9606;ENSP00000334061\nPLK1;9606;ENSP00000300093",
+ "entities_ssv html text": "CDK1;9606;ENSP00000378699\nHDAC6;9606;ENSP00000334061\nPLK1;9606;ENSP00000300093",
+ "entities_ssv no_match bytes": "",
+ "entities_ssv no_match text": "",
+ "entities_ssv reflect bytes": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_ssv reflect text": "CDK1;9606;ENSP00000378699\nPLK1;9606;ENSP00000300093",
+ "entities_tsv accents bytes": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093\nM\u00e9ni\u00e9re disease\t-26\tDOID:9849",
+ "entities_tsv accents text": "CDK1\t9606\tENSP00000378699\nM\u00e9ni\u00e9re disease\t-26\tDOID:9849\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv ascii bytes": "CDK1\t9606\tENSP00000378699\nHDAC6\t9606\tENSP00000334061\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv ascii text": "CDK1\t9606\tENSP00000378699\nHDAC6\t9606\tENSP00000334061\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv empty bytes": "",
+ "entities_tsv empty text": "",
+ "entities_tsv ends_in_greek bytes": "GSK3\u03b2\t9606\tENSP00000324806\nCK2\u03b1\t9606\tENSP00000217244",
+ "entities_tsv ends_in_greek text": "CK2\u03b1\t9606\tENSP00000217244\nGSK3\u03b2\t9606\tENSP00000324806",
+ "entities_tsv four_byte bytes": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv four_byte text": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv greek bytes": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv greek text": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv html bytes": "CDK1\t9606\tENSP00000378699\nHDAC6\t9606\tENSP00000334061\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv html text": "CDK1\t9606\tENSP00000378699\nHDAC6\t9606\tENSP00000334061\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv no_match bytes": "",
+ "entities_tsv no_match text": "",
+ "entities_tsv reflect bytes": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_tsv reflect text": "CDK1\t9606\tENSP00000378699\nPLK1\t9606\tENSP00000300093",
+ "entities_xml accents bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">M\u00e9ni\u00e9re disease</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">-26</type><identifier xsi:type=\"xsd:string\">DOID:9849</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml accents text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">M\u00e9ni\u00e9re disease</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">-26</type><identifier xsi:type=\"xsd:string\">DOID:9849</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml ascii bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">HDAC6</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000334061</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml ascii text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">HDAC6</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000334061</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml empty bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items></items></GetEntitiesResponse>",
+ "entities_xml empty text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items></items></GetEntitiesResponse>",
+ "entities_xml ends_in_greek bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">CK2\u03b1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000217244</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">GSK3\u03b2</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000324806</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml ends_in_greek text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">CK2\u03b1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000217244</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">GSK3\u03b2</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000324806</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml four_byte bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml four_byte text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml greek bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml greek text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml html bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">HDAC6</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000334061</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml html text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">HDAC6</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000334061</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml no_match bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items></items></GetEntitiesResponse>",
+ "entities_xml no_match text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items></items></GetEntitiesResponse>",
+ "entities_xml reflect bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "entities_xml reflect text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><GetEntitiesResponse xmlns=\"Reflect\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"><items><item><name xsi:type=\"xsd:string\">PLK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000300093</identifier></entity></entities></item><item><name xsi:type=\"xsd:string\">CDK1</name><count xsi:type=\"xsd:int\">1</count><entities><entity><type xsi:type=\"xsd:int\">9606</type><identifier xsi:type=\"xsd:string\">ENSP00000378699</identifier></entity></entities></item></items></GetEntitiesResponse>",
+ "html accents bytes": "<span class=\"reflect_match\" style=\"background-color: #8DD3C7 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cc5417d1f376c57b029d7ef10bbac2f3','M\u00e9ni\u00e9re disease')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cc5417d1f376c57b029d7ef10bbac2f3','M\u00e9ni\u00e9re disease')\">M\u00e9ni\u00e9re disease</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> (r\u00e9sum\u00e9) <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cc5417d1f376c57b029d7ef10bbac2f3\">-26.DOID:9849</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n  <span>-26</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html accents text": "<span class=\"reflect_match\" style=\"background-color: #8DD3C7 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cc5417d1f376c57b029d7ef10bbac2f3','M\u00e9ni\u00e9re disease')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cc5417d1f376c57b029d7ef10bbac2f3','M\u00e9ni\u00e9re disease')\">M\u00e9ni\u00e9re disease</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> (r\u00e9sum\u00e9) <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cc5417d1f376c57b029d7ef10bbac2f3\">-26.DOID:9849</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n  <span>-26</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html ascii bytes": "<span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span> bind <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\">HDAC6</span>.<div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html ascii text": "<span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span> bind <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\">HDAC6</span>.<div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html empty bytes": "<div class=\"reflect_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html empty text": "<div class=\"reflect_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html ends_in_greek bytes": "Kinase <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('edb7d83eb094f574016c74420cd37232','CK2\u03b1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('edb7d83eb094f574016c74420cd37232','CK2\u03b1')\">CK2\u03b1</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('1249275c180a253d24599edc89416eb0','GSK3\u03b2')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('1249275c180a253d24599edc89416eb0','GSK3\u03b2')\">GSK3\u03b2</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"edb7d83eb094f574016c74420cd37232\">9606.ENSP00000217244</span>\n  <span name=\"1249275c180a253d24599edc89416eb0\">9606.ENSP00000324806</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html ends_in_greek text": "Kinase <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('edb7d83eb094f574016c74420cd37232','CK2\u03b1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('edb7d83eb094f574016c74420cd37232','CK2\u03b1')\">CK2\u03b1</span> and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('1249275c180a253d24599edc89416eb0','GSK3\u03b2')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('1249275c180a253d24599edc89416eb0','GSK3\u03b2')\">GSK3\u03b2</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"edb7d83eb094f574016c74420cd37232\">9606.ENSP00000217244</span>\n  <span name=\"1249275c180a253d24599edc89416eb0\">9606.ENSP00000324806</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html four_byte bytes": "\ud835\udefc = 0.05, <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span>; \ud835\udefcPLK1 \ud835\udefc <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html four_byte text": "\ud835\udefc = 0.05, <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span>; \ud835\udefcPLK1 \ud835\udefc <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html greek bytes": "The \u03b1-subunit and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span>; \u03b2-catenin, <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span>.<div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html greek text": "The \u03b1-subunit and <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span>; \u03b2-catenin, <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span>.<div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html html bytes": "<!DOCTYPE html>\n<html><head><base href=\"http://example.org/\" /><title>CDK1 \u03b1</title><script src=\"reflect.js\" type=\"text/javascript\"></script></head>\n<body class=\"\u03b2\"><p>\u03b1 <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> &amp; <b><span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span></b></p>\n<a href=\"CDK1\"><span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\">HDAC6</span></a><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html html text": "<!DOCTYPE html>\n<html><head><base href=\"http://example.org/\" /><title>CDK1 \u03b1</title><script src=\"reflect.js\" type=\"text/javascript\"></script></head>\n<body class=\"\u03b2\"><p>\u03b1 <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> &amp; <b><span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span></b></p>\n<a href=\"CDK1\"><span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('94e4b0470a3bb69084d9ed9c72cc341a','HDAC6')\">HDAC6</span></a><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html no_match bytes": "Nothing \u03b1 here.<div class=\"reflect_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html no_match text": "Nothing \u03b1 here.<div class=\"reflect_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html reflect bytes": "<p>\u03b1 <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span></p><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html reflect text": "<p>\u03b1 <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('31ba6aa9d6e3fe3045c3c04a01a88307','CDK1')\">CDK1</span> <span class=\"reflect_match\" style=\"background-color: #FB8072 !important; color:black !important;\" onMouseOver=\"startReflectPopupTimer('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\" onMouseOut=\"stopReflectPopupTimer()\" onclick=\"showReflectPopup('cfb8e524b34832cc9dfbd4744b3995c7','PLK1')\">PLK1</span></p><div class=\"reflect_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"reflect_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"reflect_div_doi\">http://example.org/a.html</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes accents bytes": "<span class=\"tagger_match DOID:9849\" style=\"background-color: #8DD3C7; color:black;\" >M\u00e9ni\u00e9re disease</span> and <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> (r\u00e9sum\u00e9) <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cc5417d1f376c57b029d7ef10bbac2f3\">-26.DOID:9849</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n  <span>-26</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes accents text": "<span class=\"tagger_match DOID:9849\" style=\"background-color: #8DD3C7; color:black;\" >M\u00e9ni\u00e9re disease</span> and <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> (r\u00e9sum\u00e9) <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cc5417d1f376c57b029d7ef10bbac2f3\">-26.DOID:9849</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n  <span>-26</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes ascii bytes": "<span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> and <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span> bind <span class=\"tagger_match ENSP00000334061\" style=\"background-color: #FB8072; color:black;\" >HDAC6</span>.<div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes ascii text": "<span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> and <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span> bind <span class=\"tagger_match ENSP00000334061\" style=\"background-color: #FB8072; color:black;\" >HDAC6</span>.<div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes empty bytes": "<div class=\"tagger_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes empty text": "<div class=\"tagger_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes ends_in_greek bytes": "Kinase <span class=\"tagger_match ENSP00000217244\" style=\"background-color: #FB8072; color:black;\" >CK2\u03b1</span> and <span class=\"tagger_match ENSP00000324806\" style=\"background-color: #FB8072; color:black;\" >GSK3\u03b2</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"edb7d83eb094f574016c74420cd37232\">9606.ENSP00000217244</span>\n  <span name=\"1249275c180a253d24599edc89416eb0\">9606.ENSP00000324806</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes ends_in_greek text": "Kinase <span class=\"tagger_match ENSP00000217244\" style=\"background-color: #FB8072; color:black;\" >CK2\u03b1</span> and <span class=\"tagger_match ENSP00000324806\" style=\"background-color: #FB8072; color:black;\" >GSK3\u03b2</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"edb7d83eb094f574016c74420cd37232\">9606.ENSP00000217244</span>\n  <span name=\"1249275c180a253d24599edc89416eb0\">9606.ENSP00000324806</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes four_byte bytes": "\ud835\udefc = 0.05, <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span>; \ud835\udefcPLK1 \ud835\udefc <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes four_byte text": "\ud835\udefc = 0.05, <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span>; \ud835\udefcPLK1 \ud835\udefc <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes greek bytes": "The \u03b1-subunit and <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span>; \u03b2-catenin, <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span>.<div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes greek text": "The \u03b1-subunit and <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span>; \u03b2-catenin, <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span>.<div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes html bytes": "<!DOCTYPE html>\n<html><head><title>CDK1 \u03b1</title><script src=\"reflect.js\" type=\"text/javascript\"></script></head>\n<body class=\"\u03b2\"><p>\u03b1 <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> &amp; <b><span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span></b></p>\n<a href=\"CDK1\"><span class=\"tagger_match ENSP00000334061\" style=\"background-color: #FB8072; color:black;\" >HDAC6</span></a><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes html text": "<!DOCTYPE html>\n<html><head><title>CDK1 \u03b1</title><script src=\"reflect.js\" type=\"text/javascript\"></script></head>\n<body class=\"\u03b2\"><p>\u03b1 <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> &amp; <b><span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span></b></p>\n<a href=\"CDK1\"><span class=\"tagger_match ENSP00000334061\" style=\"background-color: #FB8072; color:black;\" >HDAC6</span></a><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"94e4b0470a3bb69084d9ed9c72cc341a\">9606.ENSP00000334061</span>\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes no_match bytes": "Nothing \u03b1 here.<div class=\"tagger_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes no_match text": "Nothing \u03b1 here.<div class=\"tagger_entities\" style=\"display: none;\">\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes reflect bytes": "<p>\u03b1 <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span></p><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "html_classes reflect text": "<p>\u03b1 <span class=\"tagger_match ENSP00000378699\" style=\"background-color: #FB8072; color:black;\" >CDK1</span> <span class=\"tagger_match ENSP00000300093\" style=\"background-color: #FB8072; color:black;\" >PLK1</span></p><div class=\"tagger_entities\" style=\"display: none;\">\n  <span name=\"31ba6aa9d6e3fe3045c3c04a01a88307\">9606.ENSP00000378699</span>\n  <span name=\"cfb8e524b34832cc9dfbd4744b3995c7\">9606.ENSP00000300093</span>\n</div>\n<div style=\"display: none;\" class=\"tagger_entity_types\">\n  <span>9606</span>\n</div>\n<div style=\"display: none;\" id=\"tagger_div_doi\">None</div>\n<div name=\"reflect_v2\" style=\"display: none;\"></div>\n</body>\n</html>\n",
+ "jsonld accents": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"DOID:9849\"},\"target\":\"1#char=0,15\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=20,24\"},{\"@id\":\"_:annotations/2\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=34,38\"}],\"@id\":\"_:annotations\"}",
+ "jsonld ascii": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=0,4\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=9,13\"},{\"@id\":\"_:annotations/2\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000334061\"},\"target\":\"1#char=19,24\"}],\"@id\":\"_:annotations\"}",
+ "jsonld empty": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[],\"@id\":\"_:annotations\"}",
+ "jsonld ends_in_greek": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[],\"@id\":\"_:annotations\"}",
+ "jsonld four_byte": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=10,14\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=24,28\"}],\"@id\":\"_:annotations\"}",
+ "jsonld greek": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=18,22\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=35,39\"}],\"@id\":\"_:annotations\"}",
+ "jsonld html": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=78,82\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=92,96\"},{\"@id\":\"_:annotations/2\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000334061\"},\"target\":\"1#char=120,125\"}],\"@id\":\"_:annotations\"}",
+ "jsonld no_match": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[],\"@id\":\"_:annotations\"}",
+ "jsonld reflect": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@graph\":[{\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"1#char=53,57\"},{\"@id\":\"_:annotations/1\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000300093\"},\"target\":\"1#char=65,69\"}],\"@id\":\"_:annotations\"}",
+ "jsonld_index accents": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"DOID:9849\"},\"target\":\"_:#char=0,15\"}",
+ "jsonld_index ascii": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"_:#char=0,4\"}",
+ "jsonld_index empty": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\"}",
+ "jsonld_index ends_in_greek": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\"}",
+ "jsonld_index four_byte": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"_:#char=10,14\"}",
+ "jsonld_index greek": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"_:#char=18,22\"}",
+ "jsonld_index html": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"_:#char=78,82\"}",
+ "jsonld_index no_match": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\"}",
+ "jsonld_index reflect": "{\"@context\":[\"http://nlplab.org/ns/restoa-context-20150307.json\",\"http://nlplab.org/ns/bio-20151118.jsonld\"],\"@id\":\"_:annotations/0\",\"body\":{\"@id\":\"stringdb:9606.ENSP00000378699\"},\"target\":\"_:#char=53,57\"}",
+ "matched accents bytes": [
+  "M\u00e9ni\u00e9re disease",
+  "CDK1",
+  "PLK1"
+ ],
+ "matched accents text": [
+  "M\u00e9ni\u00e9re disease",
+  "CDK1",
+  "PLK1"
+ ],
+ "matched ascii bytes": [
+  "CDK1",
+  "PLK1",
+  "HDAC6"
+ ],
+ "matched ascii text": [
+  "CDK1",
+  "PLK1",
+  "HDAC6"
+ ],
+ "matched empty bytes": [],
+ "matched empty text": [],
+ "matched ends_in_greek bytes": [
+  "CK2\u03b1",
+  "GSK3\u03b2"
+ ],
+ "matched ends_in_greek text": [
+  "CK2\u03b1",
+  "GSK3\u03b2"
+ ],
+ "matched four_byte bytes": [
+  "CDK1",
+  "PLK1"
+ ],
+ "matched four_byte text": [
+  "CDK1",
+  "PLK1"
+ ],
+ "matched greek bytes": [
+  "CDK1",
+  "PLK1"
+ ],
+ "matched greek text": [
+  "CDK1",
+  "PLK1"
+ ],
+ "matched html bytes": [
+  "</body>",
+  "</html>",
+  "CDK1",
+  "PLK1",
+  "HDAC6"
+ ],
+ "matched html text": [
+  "</body>",
+  "</html>",
+  "CDK1",
+  "PLK1",
+  "HDAC6"
+ ],
+ "matched no_match bytes": [],
+ "matched no_match text": [],
+ "matched reflect bytes": [
+  "<span onMouseOver=\"startReflectPopupTimer('x')\">",
+  "</span>",
+  "CDK1",
+  "PLK1"
+ ],
+ "matched reflect text": [
+  "<span onMouseOver=\"startReflectPopupTimer('x')\">",
+  "</span>",
+  "CDK1",
+  "PLK1"
+ ],
+ "matches accents bytes": [
+  [
+   0,
+   16,
+   [
+    [
+     -26,
+     "DOID:9849"
+    ]
+   ]
+  ],
+  [
+   22,
+   25,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   38,
+   41,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches accents text": [
+  [
+   0,
+   14,
+   [
+    [
+     -26,
+     "DOID:9849"
+    ]
+   ]
+  ],
+  [
+   20,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   34,
+   37,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches ascii bytes": [
+  [
+   0,
+   3,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   9,
+   12,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   19,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "matches ascii text": [
+  [
+   0,
+   3,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   9,
+   12,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   19,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "matches blocked": [
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    7,
+    11,
+    [
+     [
+      9606,
+      "ENSP00000217244"
+     ]
+    ]
+   ],
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ],
+  [
+   [
+    17,
+    22,
+    [
+     [
+      9606,
+      "ENSP00000324806"
+     ]
+    ]
+   ]
+  ]
+ ],
+ "matches document type": [
+  [
+   7,
+   11,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   17,
+   22,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "matches empty bytes": [],
+ "matches empty text": [],
+ "matches ends_in_greek bytes": [
+  [
+   7,
+   11,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   17,
+   22,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "matches ends_in_greek text": [
+  [
+   7,
+   10,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   16,
+   20,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "matches four_byte bytes": [
+  [
+   13,
+   16,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   33,
+   36,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches four_byte text": [
+  [
+   10,
+   13,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   24,
+   27,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches greek bytes": [
+  [
+   19,
+   22,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   37,
+   40,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches greek text": [
+  [
+   18,
+   21,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   35,
+   38,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches html bytes": [
+  [
+   132,
+   138,
+   null
+  ],
+  [
+   139,
+   145,
+   null
+  ],
+  [
+   81,
+   84,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   95,
+   98,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   123,
+   127,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "matches html text": [
+  [
+   129,
+   135,
+   null
+  ],
+  [
+   136,
+   142,
+   null
+  ],
+  [
+   78,
+   81,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   92,
+   95,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   120,
+   124,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "matches no_match bytes": [],
+ "matches no_match text": [],
+ "matches reflect bytes": [
+  [
+   6,
+   53,
+   null
+  ],
+  [
+   58,
+   64,
+   null
+  ],
+  [
+   54,
+   57,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   66,
+   69,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "matches reflect text": [
+  [
+   5,
+   52,
+   null
+  ],
+  [
+   57,
+   63,
+   null
+  ],
+  [
+   53,
+   56,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   65,
+   68,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap accents bytes": [
+  [
+   0,
+   16,
+   [
+    [
+     -26,
+     "DOID:9849"
+    ]
+   ]
+  ],
+  [
+   22,
+   25,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   38,
+   41,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap accents text": [
+  [
+   0,
+   14,
+   [
+    [
+     -26,
+     "DOID:9849"
+    ]
+   ]
+  ],
+  [
+   20,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   34,
+   37,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap ascii bytes": [
+  [
+   0,
+   3,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   9,
+   12,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   19,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "overlap ascii text": [
+  [
+   0,
+   3,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   9,
+   12,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   19,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "overlap empty bytes": [],
+ "overlap empty text": [],
+ "overlap ends_in_greek bytes": [
+  [
+   7,
+   11,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   17,
+   22,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "overlap ends_in_greek text": [
+  [
+   7,
+   10,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   16,
+   20,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "overlap four_byte bytes": [
+  [
+   13,
+   16,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   33,
+   36,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap four_byte text": [
+  [
+   10,
+   13,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   24,
+   27,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap greek bytes": [
+  [
+   19,
+   22,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   37,
+   40,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap greek text": [
+  [
+   18,
+   21,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   35,
+   38,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "overlap html bytes": [
+  [
+   81,
+   84,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ]
+ ],
+ "overlap html text": [
+  [
+   78,
+   81,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ]
+ ],
+ "overlap no_match bytes": [],
+ "overlap no_match text": [],
+ "overlap reflect bytes": [],
+ "overlap reflect text": [],
+ "reloaded": [
+  [
+   [
+    9606,
+    "ENSP00000217244"
+   ]
+  ],
+  [
+   [
+    9606,
+    "ENSP00000324806"
+   ]
+  ],
+  [
+   [
+    -26,
+    "DOID:9849"
+   ]
+  ],
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true
+ ],
+ "resolve 'DOID:9849'": [
+  [
+   -26,
+   "DOID:9849"
+  ]
+ ],
+ "resolve 'ENSP00000217244'": [
+  [
+   9606,
+   "ENSP00000217244"
+  ]
+ ],
+ "resolve 'ENSP00000324806'": [
+  [
+   9606,
+   "ENSP00000324806"
+  ]
+ ],
+ "utf8_coordinates accents": [
+  [
+   0,
+   14,
+   [
+    [
+     -26,
+     "DOID:9849"
+    ]
+   ]
+  ],
+  [
+   20,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   34,
+   37,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates ascii": [
+  [
+   0,
+   3,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   9,
+   12,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   19,
+   23,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates empty": [],
+ "utf8_coordinates ends_in_greek": [
+  [
+   7,
+   10,
+   [
+    [
+     9606,
+     "ENSP00000217244"
+    ]
+   ]
+  ],
+  [
+   16,
+   20,
+   [
+    [
+     9606,
+     "ENSP00000324806"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates four_byte": [
+  [
+   10,
+   13,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   24,
+   27,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates greek": [
+  [
+   18,
+   21,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   35,
+   38,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates html": [
+  [
+   129,
+   135,
+   null
+  ],
+  [
+   136,
+   142,
+   null
+  ],
+  [
+   78,
+   81,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   92,
+   95,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ],
+  [
+   120,
+   124,
+   [
+    [
+     9606,
+     "ENSP00000334061"
+    ]
+   ]
+  ]
+ ],
+ "utf8_coordinates no_match": [],
+ "utf8_coordinates reflect": [
+  [
+   5,
+   52,
+   null
+  ],
+  [
+   57,
+   63,
+   null
+  ],
+  [
+   53,
+   56,
+   [
+    [
+     9606,
+     "ENSP00000378699"
+    ]
+   ]
+  ],
+  [
+   65,
+   68,
+   [
+    [
+     9606,
+     "ENSP00000300093"
+    ]
+   ]
+  ]
+ ]
+}

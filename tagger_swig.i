@@ -1,5 +1,16 @@
 %module tagger_swig
 
+// Documents are passed as UTF-8 bytes in both Python 2 and 3, because the
+// positions of matches are byte offsets into them.
+%typemap(in) char* document {
+	if (!PyBytes_Check($input)) {
+		SWIG_exception_fail(SWIG_TypeError, "document must be UTF-8 encoded bytes");
+	}
+	$1 = PyBytes_AS_STRING($input);
+}
+
+%typemap(freearg) char* document ""
+
 %typemap(in) int* entity_types {
 	int size = PyList_Size($input);
 	$1 = new int[size];

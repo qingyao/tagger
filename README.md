@@ -22,7 +22,7 @@ tagcorpus is known to compile under Suse Linux.  If you are compiling under MacO
 
 ### Compiling and installation ###
 
-To configure, edit the makefile and ensure that the CFLAGS variable includes a -I (capital i) option that points to your Python.h wherever it is installed on your system.
+The makefile asks Python where its Python.h is. To use another Python than the default `python3`, set PYTHON3, for example `make PYTHON3=python3.12`.
 
 ~~~~
 make
@@ -31,6 +31,22 @@ make
 and then ensure tagcorpus is in your path.
 
 Alternatively, you can download a Docker image with the tagger already compiled.
+
+`make` also builds the Python interface (`tagger.py`) for Python 3. To build it for Python 2 as well, which the Mamba server still needs:
+
+~~~~
+make python2 PYTHON2=/opt/python2.7/bin/python2.7
+~~~~
+
+Both versions can be built in the same folder. `get_matches` returns character positions for a text document, and byte positions for a document given as UTF-8 bytes.
+
+### Testing ###
+
+A quick test with a small dictionary, for Python 2 or 3:
+
+~~~~
+python3 tests/test_tagger.py
+~~~~
 
 ### Predefined dictionaries ###
 
