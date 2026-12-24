@@ -350,7 +350,9 @@ void Tagger::load_names(const char* entities_filename, const char* names_filenam
 			else {
 				bool entity_already_added = false;
 				for (int i = 0; i < it2->second.size(); i++) {
-					if (it2->second[i].id.serial == it1->second.id.serial) {
+					// Without serials, id holds the address of the identifier, which is
+					// the same for the same entity. Compare it in full, not id.serial.
+					if (this->serials_only ? it2->second[i].id.serial == it1->second.id.serial : it2->second[i].id.string == it1->second.id.string) {
 						entity_already_added = true;
 						break;
 					}

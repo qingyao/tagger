@@ -18,10 +18,14 @@ python3: tagger_swig.py _tagger_swig$(PYTHON3_SUFFIX)
 
 python2: tagger_swig.py _tagger_swig.so
 
-.PHONY: all python3 python2 clean
+.PHONY: all python3 python2 test clean
+
+test: python3 tests/test_load_names
+	tests/test_load_names
+	$(PYTHON3) tests/test_tagger.py
 
 clean:
-	rm -f tagger_swig.py tagcorpus cleandict environments organisms species spring *.pyc *_wrap.cxx *.o *.a *.so
+	rm -f tagger_swig.py tagcorpus cleandict environments organisms species spring tests/test_load_names *.pyc *_wrap.cxx *.o *.a *.so
 
 #
 # Make C-style Python interpreter wrapper C-code layer.

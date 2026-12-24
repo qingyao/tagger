@@ -42,11 +42,7 @@ Both versions can be built in the same folder. `get_matches` returns character p
 
 ### Testing ###
 
-A quick test with a small dictionary, for Python 2 or 3:
-
-~~~~
-python3 tests/test_tagger.py
-~~~~
+`make test` runs the quick tests with small dictionaries. `tests/test_tagger.py` tests the Python interface and also runs with Python 2.
 
 ### Predefined dictionaries ###
 
